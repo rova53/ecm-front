@@ -1,0 +1,166 @@
+.tabs {
+    margin-top: 3rem;
+}
+
+.tabHeaders {
+    display: flex;
+    gap: 0.5rem;
+    border-bottom: 2px solid var(--color-border, #e5e7eb);
+}
+
+.tabHeader {
+    padding: 1rem 1.5rem;
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--color-text-secondary, #6b7280);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-bottom: -2px;
+}
+
+.tabHeader:hover {
+    color: var(--color-text, #000);
+}
+
+.tabHeader.active {
+    color: var(--color-primary, #000);
+    border-bottom-color: var(--color-primary, #000);
+    font-weight: 600;
+}
+
+.tabContent {
+    padding: 2rem 0;
+}
+
+.description h3,
+.specifications h3,
+.reviews h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0 0 1rem 0;
+    color: var(--color-text, #000);
+}
+
+.description p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--color-text-secondary, #6b7280);
+    margin: 0;
+}
+
+.specsTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.specsTable tr {
+    border-bottom: 1px solid var(--color-border, #e5e7eb);
+}
+
+.specsTable tr:last-child {
+    border-bottom: none;
+}
+
+.specLabel {
+    padding: 1rem 0;
+    font-weight: 600;
+    color: var(--color-text, #000);
+    width: 40%;
+}
+
+.specValue {
+    padding: 1rem 0;
+    color: var(--color-text-secondary, #6b7280);
+}
+
+.noData {
+    font-size: 1rem;
+    color: var(--color-text-secondary, #6b7280);
+    text-align: center;
+    padding: 2rem;
+}
+
+.reviewsList {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.reviewCard {
+    padding: 1.5rem;
+    background: var(--color-background-alt, #f9fafb);
+    border-radius: var(--border-radius-md, 0.5rem);
+    border: 1px solid var(--color-border, #e5e7eb);
+}
+
+.reviewHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+}
+
+.reviewUser {
+    font-weight: 600;
+    color: var(--color-text, #000);
+    margin-bottom: 0.25rem;
+}
+
+.reviewDate {
+    font-size: 0.875rem;
+    color: var(--color-text-secondary, #6b7280);
+}
+
+.reviewStars {
+    display: flex;
+    gap: 0.125rem;
+}
+
+.starFilled {
+    color: #fbbf24;
+}
+
+.starEmpty {
+    color: #d1d5db;
+}
+
+.reviewComment {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    color: var(--color-text-secondary, #6b7280);
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .tabHeaders {
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .tabHeaders::-webkit-scrollbar {
+        display: none;
+    }
+
+    .tabHeader {
+        padding: 0.75rem 1rem;
+        font-size: 0.9375rem;
+        white-space: nowrap;
+    }
+
+    .tabContent {
+        padding: 1.5rem 0;
+    }
+
+    .specLabel,
+    .specValue {
+        padding: 0.75rem 0;
+    }
+
+    .specLabel {
+        width: 50%;
+    }
+}

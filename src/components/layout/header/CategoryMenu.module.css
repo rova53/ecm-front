@@ -1,0 +1,38 @@
+.categoryMenu {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.categoryLink {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    color: var(--color-text, #000);
+    text-decoration: none;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: var(--border-radius-md, 0.5rem);
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.categoryLink:hover {
+    background: var(--color-background-alt, #f9fafb);
+    color: var(--color-primary, #000);
+}
+
+.icon {
+    font-size: 1.125rem;
+    line-height: 1;
+}
+
+@media (max-width: 1024px) {
+    .categoryMenu {
+        display: none;
+    }
+}

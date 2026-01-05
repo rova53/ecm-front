@@ -1,0 +1,69 @@
+{
+    "common": {
+        "home": "Accueil",
+        "products": "Produits",
+        "cart": "Panier",
+        "account": "Mon compte",
+        "login": "Connexion",
+        "register": "Inscription",
+        "logout": "Déconnexion",
+        "search": "Rechercher",
+        "loading": "Chargement...",
+        "error": "Erreur",
+        "save": "Enregistrer",
+        "cancel": "Annuler",
+        "delete": "Supprimer",
+        "edit": "Modifier",
+        "back": "Retour"
+    },
+    "nav": {
+        "categories": "Catégories",
+        "deals": "Promotions",
+        "newArrivals": "Nouveautés",
+        "contact": "Contact"
+    },
+    "product": {
+        "price": "Prix",
+        "addToCart": "Ajouter au panier",
+        "outOfStock": "Rupture de stock",
+        "inStock": "En stock",
+        "description": "Description",
+        "details": "Détails"
+    },
+    "cart": {
+        "title": "Votre panier",
+        "empty": "Votre panier est vide",
+        "subtotal": "Sous-total",
+        "shipping": "Livraison",
+        "total": "Total",
+        "checkout": "Commander",
+        "continueShopping": "Continuer mes achats"
+    },
+    "account": {
+        "profile": "Mon profil",
+        "orders": "Mes commandes",
+        "addresses": "Mes adresses",
+        "wishlist": "Mes favoris",
+        "settings": "Paramètres",
+        "personalInfo": "Informations personnelles",
+        "orderHistory": "Historique des commandes"
+    },
+    "auth": {
+        "loginTitle": "Connexion",
+        "registerTitle": "Inscription",
+        "email": "Email",
+        "password": "Mot de passe",
+        "fullName": "Nom complet",
+        "alreadyHaveAccount": "Déjà un compte ?",
+        "dontHaveAccount": "Pas encore de compte ?",
+        "forgotPassword": "Mot de passe oublié ?"
+    },
+    "errors": {
+        "404": "Page non trouvée",
+        "500": "Erreur serveur",
+        "notFound": "La page que vous recherchez n'existe pas",
+        "serverError": "Une erreur s'est produite",
+        "tryAgain": "Réessayer",
+        "backHome": "Retour à l'accueil"
+    }
+}

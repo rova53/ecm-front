@@ -1,0 +1,122 @@
+.imageContainer {
+    position: relative;
+    overflow: hidden;
+    background-color: #f0f0f0;
+}
+
+.image {
+    transition: opacity 0.3s ease-in-out;
+}
+
+.loading {
+    opacity: 0;
+}
+
+.loaded {
+    opacity: 1;
+}
+
+.error {
+    opacity: 0.5;
+}
+
+/* Skeleton loader */
+.skeleton {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg,
+            #f0f0f0 0%,
+            #e0e0e0 20%,
+            #f0f0f0 40%,
+            #f0f0f0 100%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    z-index: 1;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Error overlay */
+.errorOverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(240, 240, 240, 0.9);
+    z-index: 2;
+}
+
+.errorIcon {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    opacity: 0.5;
+}
+
+.errorText {
+    font-size: 0.875rem;
+    color: #666;
+}
+
+/* Avatar */
+.avatar {
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Background image */
+.backgroundContainer {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.backgroundImage {
+    object-fit: cover;
+    z-index: 0;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.backgroundContent {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .errorIcon {
+        font-size: 2rem;
+    }
+
+    .errorText {
+        font-size: 0.75rem;
+    }
+}

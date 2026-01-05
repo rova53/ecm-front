@@ -1,0 +1,82 @@
+.container {
+    width: 100%;
+    position: relative;
+}
+
+/* Skeleton générique */
+.skeleton {
+    width: 100%;
+    min-height: 200px;
+    background: linear-gradient(90deg,
+            #f0f0f0 0%,
+            #e0e0e0 20%,
+            #f0f0f0 40%,
+            #f0f0f0 100%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    border-radius: 8px;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Lazy image */
+.lazyImage {
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.lazyImage[src] {
+    opacity: 1;
+}
+
+/* Section skeleton */
+.sectionSkeleton {
+    padding: 2rem 0;
+}
+
+.skeletonLine {
+    height: 20px;
+    margin-bottom: 1rem;
+    background: linear-gradient(90deg,
+            #f0f0f0 0%,
+            #e0e0e0 20%,
+            #f0f0f0 40%,
+            #f0f0f0 100%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    border-radius: 4px;
+}
+
+.skeletonLine:nth-child(1) {
+    width: 80%;
+}
+
+.skeletonLine:nth-child(2) {
+    width: 60%;
+}
+
+.skeletonLine:nth-child(3) {
+    width: 70%;
+}
+
+/* Animations */
+@media (prefers-reduced-motion: reduce) {
+
+    .skeleton,
+    .skeletonLine {
+        animation: none;
+        background: #f0f0f0;
+    }
+
+    .lazyImage {
+        transition: none;
+    }
+}

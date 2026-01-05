@@ -1,0 +1,69 @@
+{
+    "common": {
+        "home": "Startseite",
+        "products": "Produkte",
+        "cart": "Warenkorb",
+        "account": "Mein Konto",
+        "login": "Anmelden",
+        "register": "Registrieren",
+        "logout": "Abmelden",
+        "search": "Suchen",
+        "loading": "Wird geladen...",
+        "error": "Fehler",
+        "save": "Speichern",
+        "cancel": "Abbrechen",
+        "delete": "Löschen",
+        "edit": "Bearbeiten",
+        "back": "Zurück"
+    },
+    "nav": {
+        "categories": "Kategorien",
+        "deals": "Angebote",
+        "newArrivals": "Neuheiten",
+        "contact": "Kontakt"
+    },
+    "product": {
+        "price": "Preis",
+        "addToCart": "In den Warenkorb",
+        "outOfStock": "Ausverkauft",
+        "inStock": "Auf Lager",
+        "description": "Beschreibung",
+        "details": "Details"
+    },
+    "cart": {
+        "title": "Ihr Warenkorb",
+        "empty": "Ihr Warenkorb ist leer",
+        "subtotal": "Zwischensumme",
+        "shipping": "Versand",
+        "total": "Gesamt",
+        "checkout": "Zur Kasse",
+        "continueShopping": "Weiter Einkaufen"
+    },
+    "account": {
+        "profile": "Mein Profil",
+        "orders": "Meine Bestellungen",
+        "addresses": "Meine Adressen",
+        "wishlist": "Meine Wunschliste",
+        "settings": "Einstellungen",
+        "personalInfo": "Persönliche Informationen",
+        "orderHistory": "Bestellverlauf"
+    },
+    "auth": {
+        "loginTitle": "Anmelden",
+        "registerTitle": "Registrieren",
+        "email": "E-Mail",
+        "password": "Passwort",
+        "fullName": "Vollständiger Name",
+        "alreadyHaveAccount": "Bereits ein Konto?",
+        "dontHaveAccount": "Noch kein Konto?",
+        "forgotPassword": "Passwort vergessen?"
+    },
+    "errors": {
+        "404": "Seite Nicht Gefunden",
+        "500": "Serverfehler",
+        "notFound": "Die gesuchte Seite existiert nicht",
+        "serverError": "Ein Fehler ist aufgetreten",
+        "tryAgain": "Erneut Versuchen",
+        "backHome": "Zurück zur Startseite"
+    }
+}

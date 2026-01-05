@@ -1,0 +1,53 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - heading "Connexion" [level=1] [ref=e6]
+        - paragraph [ref=e7]: Bon retour parmi nous ! Connectez-vous pour continuer.
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - generic [ref=e10]: Adresse email
+          - textbox "Adresse email" [ref=e11]:
+            - /placeholder: votre@email.com
+            - text: test@example.com
+        - generic [ref=e12]:
+          - generic [ref=e13]:
+            - generic [ref=e14]: Mot de passe
+            - link "Mot de passe oublié ?" [ref=e15] [cursor=pointer]:
+              - /url: /forgot-password
+          - textbox "Mot de passe" [ref=e16]:
+            - /placeholder: ••••••••
+            - text: Test123
+        - generic [ref=e18] [cursor=pointer]:
+          - checkbox "Se souvenir de moi" [ref=e19]
+          - generic [ref=e20]: Se souvenir de moi
+        - button "Se connecter" [ref=e21] [cursor=pointer]:
+          - generic [ref=e22]: Se connecter
+        - generic [ref=e24]: ou
+        - button "Continuer avec Google" [ref=e26] [cursor=pointer]:
+          - img [ref=e27]
+          - text: Continuer avec Google
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - paragraph [ref=e34]:
+            - text: 💡
+            - strong [ref=e35]: "Comptes de test :"
+          - list [ref=e36]:
+            - listitem [ref=e37]:
+              - strong [ref=e38]: test@example.com
+              - text: / Test123
+            - listitem [ref=e39]:
+              - strong [ref=e40]: admin@example.com
+              - text: / Admin123
+            - listitem [ref=e41]:
+              - strong [ref=e42]: demo@example.com
+              - text: / Demo123
+        - paragraph [ref=e43]:
+          - text: Pas encore de compte ?
+          - link "Créer un compte" [ref=e44] [cursor=pointer]:
+            - /url: /register
+  - alert [ref=e45]
+```

@@ -1,0 +1,246 @@
+.noResults {
+    padding: 3rem 2rem;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.iconContainer {
+    margin-bottom: 2rem;
+}
+
+.icon {
+    color: var(--color-text-secondary, #9ca3af);
+    opacity: 0.5;
+}
+
+.title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--color-text, #000);
+    margin: 0 0 1.5rem 0;
+    line-height: 1.3;
+}
+
+.query {
+    color: var(--color-primary, #000);
+    font-style: italic;
+}
+
+.suggestions {
+    background: var(--color-background-secondary, #f9fafb);
+    border-radius: var(--border-radius-lg, 0.75rem);
+    padding: 1.5rem;
+    margin: 2rem 0;
+    text-align: left;
+}
+
+.suggestionsTitle {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-text, #000);
+    margin: 0 0 1rem 0;
+}
+
+.suggestionsList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.suggestionsList li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: 0.75rem;
+    font-size: 0.9375rem;
+    color: var(--color-text-secondary, #6b7280);
+    line-height: 1.5;
+}
+
+.suggestionsList li:before {
+    content: '•';
+    position: absolute;
+    left: 0.5rem;
+    color: var(--color-primary, #000);
+    font-weight: bold;
+}
+
+.suggestionsList li:last-child {
+    margin-bottom: 0;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    margin: 2rem 0;
+}
+
+.clearFiltersButton,
+.newSearchButton,
+.homeButton {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--border-radius-md, 0.5rem);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    border: none;
+}
+
+.clearFiltersButton {
+    background: var(--color-primary, #000);
+    color: var(--color-text-on-primary, #fff);
+}
+
+.clearFiltersButton:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.newSearchButton {
+    background: var(--color-background-secondary, #f3f4f6);
+    color: var(--color-text, #000);
+}
+
+.newSearchButton:hover {
+    background: var(--color-border, #e5e7eb);
+}
+
+.homeButton {
+    background: transparent;
+    color: var(--color-text-secondary, #6b7280);
+    border: 1px solid var(--color-border, #e5e7eb);
+}
+
+.homeButton:hover {
+    background: var(--color-background-secondary, #f9fafb);
+    border-color: var(--color-primary, #000);
+    color: var(--color-text, #000);
+}
+
+/* Suggested Products */
+.suggested {
+    margin-top: 4rem;
+    padding-top: 3rem;
+    border-top: 1px solid var(--color-border, #e5e7eb);
+}
+
+.suggestedTitle {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-text, #000);
+    margin: 0 0 2rem 0;
+    text-align: center;
+}
+
+.suggestedGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Categories */
+.categories {
+    margin-top: 4rem;
+}
+
+.categoriesTitle {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--color-text, #000);
+    margin: 0 0 1.5rem 0;
+}
+
+.categoriesGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.categoryCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1.5rem 1rem;
+    background: var(--color-background, #fff);
+    border: 2px solid var(--color-border, #e5e7eb);
+    border-radius: var(--border-radius-lg, 0.75rem);
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.categoryCard:hover {
+    border-color: var(--color-primary, #000);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.categoryIcon {
+    font-size: 2rem;
+}
+
+.categoryName {
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--color-text, #000);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .noResults {
+        padding: 2rem 1rem;
+    }
+
+    .title {
+        font-size: 1.5rem;
+    }
+
+    .icon {
+        width: 60px;
+        height: 60px;
+    }
+
+    .actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .clearFiltersButton,
+    .newSearchButton,
+    .homeButton {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .suggestedGrid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 1rem;
+    }
+
+    .categoriesGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .suggestions {
+        padding: 1rem;
+    }
+
+    .suggestionsList li {
+        font-size: 0.875rem;
+    }
+
+    .suggestedGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

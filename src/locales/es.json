@@ -1,0 +1,69 @@
+{
+    "common": {
+        "home": "Inicio",
+        "products": "Productos",
+        "cart": "Carrito",
+        "account": "Mi Cuenta",
+        "login": "Iniciar Sesión",
+        "register": "Registrarse",
+        "logout": "Cerrar Sesión",
+        "search": "Buscar",
+        "loading": "Cargando...",
+        "error": "Error",
+        "save": "Guardar",
+        "cancel": "Cancelar",
+        "delete": "Eliminar",
+        "edit": "Editar",
+        "back": "Volver"
+    },
+    "nav": {
+        "categories": "Categorías",
+        "deals": "Ofertas",
+        "newArrivals": "Novedades",
+        "contact": "Contacto"
+    },
+    "product": {
+        "price": "Precio",
+        "addToCart": "Añadir al Carrito",
+        "outOfStock": "Agotado",
+        "inStock": "En Stock",
+        "description": "Descripción",
+        "details": "Detalles"
+    },
+    "cart": {
+        "title": "Tu Carrito",
+        "empty": "Tu carrito está vacío",
+        "subtotal": "Subtotal",
+        "shipping": "Envío",
+        "total": "Total",
+        "checkout": "Finalizar Compra",
+        "continueShopping": "Seguir Comprando"
+    },
+    "account": {
+        "profile": "Mi Perfil",
+        "orders": "Mis Pedidos",
+        "addresses": "Mis Direcciones",
+        "wishlist": "Mis Favoritos",
+        "settings": "Configuración",
+        "personalInfo": "Información Personal",
+        "orderHistory": "Historial de Pedidos"
+    },
+    "auth": {
+        "loginTitle": "Iniciar Sesión",
+        "registerTitle": "Registrarse",
+        "email": "Correo Electrónico",
+        "password": "Contraseña",
+        "fullName": "Nombre Completo",
+        "alreadyHaveAccount": "¿Ya tienes cuenta?",
+        "dontHaveAccount": "¿No tienes cuenta?",
+        "forgotPassword": "¿Olvidaste tu Contraseña?"
+    },
+    "errors": {
+        "404": "Página No Encontrada",
+        "500": "Error del Servidor",
+        "notFound": "La página que buscas no existe",
+        "serverError": "Ha ocurrido un error",
+        "tryAgain": "Intentar Nuevamente",
+        "backHome": "Volver al Inicio"
+    }
+}

@@ -1,0 +1,69 @@
+{
+    "common": {
+        "home": "Home",
+        "products": "Products",
+        "cart": "Cart",
+        "account": "My Account",
+        "login": "Login",
+        "register": "Sign Up",
+        "logout": "Logout",
+        "search": "Search",
+        "loading": "Loading...",
+        "error": "Error",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "back": "Back"
+    },
+    "nav": {
+        "categories": "Categories",
+        "deals": "Deals",
+        "newArrivals": "New Arrivals",
+        "contact": "Contact"
+    },
+    "product": {
+        "price": "Price",
+        "addToCart": "Add to Cart",
+        "outOfStock": "Out of Stock",
+        "inStock": "In Stock",
+        "description": "Description",
+        "details": "Details"
+    },
+    "cart": {
+        "title": "Your Cart",
+        "empty": "Your cart is empty",
+        "subtotal": "Subtotal",
+        "shipping": "Shipping",
+        "total": "Total",
+        "checkout": "Checkout",
+        "continueShopping": "Continue Shopping"
+    },
+    "account": {
+        "profile": "My Profile",
+        "orders": "My Orders",
+        "addresses": "My Addresses",
+        "wishlist": "Wishlist",
+        "settings": "Settings",
+        "personalInfo": "Personal Information",
+        "orderHistory": "Order History"
+    },
+    "auth": {
+        "loginTitle": "Login",
+        "registerTitle": "Sign Up",
+        "email": "Email",
+        "password": "Password",
+        "fullName": "Full Name",
+        "alreadyHaveAccount": "Already have an account?",
+        "dontHaveAccount": "Don't have an account?",
+        "forgotPassword": "Forgot Password?"
+    },
+    "errors": {
+        "404": "Page Not Found",
+        "500": "Server Error",
+        "notFound": "The page you are looking for does not exist",
+        "serverError": "An error occurred",
+        "tryAgain": "Try Again",
+        "backHome": "Back to Home"
+    }
+}

@@ -1,0 +1,107 @@
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 3rem 0;
+    flex-wrap: wrap;
+}
+
+.button {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.625rem 1rem;
+    background: var(--color-background, #fff);
+    border: 1px solid var(--color-border, #e5e7eb);
+    border-radius: var(--border-radius-md, 0.5rem);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--color-text, #000);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.button:hover:not(:disabled) {
+    background: var(--color-background-alt, #f9fafb);
+    border-color: var(--color-primary, #000);
+}
+
+.button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.buttonText {
+    display: inline;
+}
+
+.pages {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.pageButton {
+    min-width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-background, #fff);
+    border: 1px solid var(--color-border, #e5e7eb);
+    border-radius: var(--border-radius-md, 0.5rem);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--color-text, #000);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.pageButton:hover {
+    background: var(--color-background-alt, #f9fafb);
+    border-color: var(--color-primary, #000);
+}
+
+.pageButton.active {
+    background: var(--color-primary, #000);
+    color: white;
+    border-color: var(--color-primary, #000);
+}
+
+.ellipsis {
+    min-width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-secondary, #6b7280);
+    font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    .buttonText {
+        display: none;
+    }
+
+    .button {
+        padding: 0.625rem;
+        min-width: 2.5rem;
+    }
+
+    .pageButton {
+        min-width: 2.25rem;
+        height: 2.25rem;
+        font-size: 0.875rem;
+    }
+
+    .pages {
+        gap: 0.125rem;
+    }
+
+    .ellipsis {
+        min-width: 2.25rem;
+        height: 2.25rem;
+    }
+}

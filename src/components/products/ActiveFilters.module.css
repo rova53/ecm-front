@@ -1,0 +1,128 @@
+.activeFilters {
+    background: var(--color-background-secondary, #f9fafb);
+    border: 1px solid var(--color-border, #e5e7eb);
+    border-radius: var(--border-radius-md, 0.5rem);
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+}
+
+.title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-text, #000);
+}
+
+.clearAll {
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--color-primary, #000);
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.25rem 0.5rem;
+    transition: opacity 0.2s ease;
+}
+
+.clearAll:hover {
+    opacity: 0.7;
+    text-decoration: underline;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.filter {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0.5rem 0.75rem;
+    background: var(--color-background, #fff);
+    border: 1px solid var(--color-border, #e5e7eb);
+    border-radius: var(--border-radius-full, 9999px);
+    font-size: 0.875rem;
+    color: var(--color-text, #000);
+    transition: all 0.2s ease;
+}
+
+.filter svg {
+    color: var(--color-text-secondary, #6b7280);
+    flex-shrink: 0;
+}
+
+.filterLabel {
+    color: var(--color-text-secondary, #6b7280);
+    font-weight: 500;
+}
+
+.filterValue {
+    font-weight: 500;
+    color: var(--color-text, #000);
+}
+
+.removeButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.125rem;
+    margin-left: 0.25rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--color-text-secondary, #9ca3af);
+    border-radius: 50%;
+    transition: all 0.2s ease;
+}
+
+.removeButton:hover {
+    background: var(--color-background-secondary, #f3f4f6);
+    color: var(--color-text, #000);
+}
+
+.removeButton svg {
+    display: block;
+}
+
+/* Hover effect on the whole filter */
+.filter:hover {
+    border-color: var(--color-primary-light, rgba(0, 0, 0, 0.2));
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .activeFilters {
+        padding: 0.75rem;
+    }
+
+    .header {
+        margin-bottom: 0.5rem;
+    }
+
+    .title {
+        font-size: 0.8125rem;
+    }
+
+    .clearAll {
+        font-size: 0.75rem;
+    }
+
+    .filter {
+        font-size: 0.8125rem;
+        padding: 0.375rem 0.625rem;
+    }
+
+    .filter svg {
+        width: 12px;
+        height: 12px;
+    }
+}
